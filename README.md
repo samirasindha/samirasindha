@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:C8102E&height=210&section=header&text=Samira&fontSize=64&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20%7C%20Machine%20Learning%20%7C%20Full-Stack&descSize=18&descAlignY=58" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2A44,100:C8102E&height=210&section=header&text=Samira%20Sindha&fontSize=60&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20%7C%20Machine%20Learning%20%7C%20Full-Stack&descSize=18&descAlignY=58" width="100%" alt="header"/>
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 ```python
 samira = {
     "studying": "B.S. Computer Science",
-    "based":    "Waco, Texas",
+    "based":    "Texas",
     "builds":   ["ML / NLP projects", "full-stack web apps", "small data pipelines"],
     "stack":    ["Python", "PyTorch", "FastAPI", "React", "Postgres"],
     "also":     "runs social media for a family business",
