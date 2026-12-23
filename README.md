@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/samirasindha">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3200&pause=900&color=1F2A44&background=FFE45C00&center=true&vCenter=true&width=760&lines=CS+student+based+in+Waco%2C+TX;I+build+ML+projects+end+to+end;Pagewise%3A+ask+your+PDFs%2C+get+the+exact+page;Freeze+the+splits.+Test+once.+Report+honestly." alt="typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3200&pause=900&color=1F2A44&background=FFE45C00&center=true&vCenter=true&width=760&lines=CS+student+based+in+Waco%2C+TX;I+build+ML+projects+end+to+end;Spoiler+Detector%3A+blurs+spoilers+right+in+your+browser;Pagewise%3A+ask+your+PDFs%2C+get+the+exact+page;Freeze+the+splits.+Test+once.+Report+honestly." alt="typing intro"/>
   </a>
 </p>
 
@@ -19,7 +19,7 @@
 ```python
 samira = {
     "studying": "B.S. Computer Science",
-    "based":    "Texas",
+    "based":    "Waco, Texas",
     "builds":   ["ML / NLP projects", "full-stack web apps", "small data pipelines"],
     "stack":    ["Python", "PyTorch", "FastAPI", "React", "Postgres"],
     "also":     "runs social media for a family business",
@@ -33,8 +33,37 @@ samira = {
 <tr>
 <td width="50%" valign="top">
 
+### [Spoiler Detector](https://github.com/samirasindha/spoiler-detector)
+`status: done`
+
+Reproduced an ACL 2019 spoiler-detection paper on 60,000 Goodreads reviews, then tested how well models catch spoilers in books they have never seen. A fine-tuned MiniLM held up best, and giving it the book's blurb improved how well it ranked spoilers within a review. It ships as a Chrome extension that blurs spoilers on Goodreads, with the model running entirely in the browser.
+
+![](https://img.shields.io/badge/paper%20baseline-reproduced-FFE45C?style=flat-square&labelColor=1F2A44)
+![](https://img.shields.io/badge/runs-100%25%20in%20browser-FFE45C?style=flat-square&labelColor=1F2A44)
+![](https://img.shields.io/badge/model-23%20MB%20int8-FFE45C?style=flat-square&labelColor=1F2A44)
+
+`Python` `PyTorch` `Transformers` `ONNX` `transformers.js` `Chrome extension`
+
+</td>
+<td width="50%" valign="top">
+
+### Shade Triage
+`status: done`
+
+Three classifiers for foundation shade complaints (depth, undertone, oxidizing), scored on hand-labeled reviews with bootstrap confidence intervals. A fine-tuned DeBERTa model beat a careful keyword baseline and a zero-shot model on depth and undertone.
+
+![](https://img.shields.io/badge/hand--labeled-647%20reviews-FFE45C?style=flat-square&labelColor=1F2A44)
+![](https://img.shields.io/badge/%22too%20warm%22%20recall-21%25%20to%2071%25-FFE45C?style=flat-square&labelColor=1F2A44)
+
+`Python` `PyTorch` `Transformers` `DeBERTa-v3`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### Pagewise
-`status: MVP built, deploying`
+`status: MVP built, evaluation in progress`
 
 A study app where students upload their course PDFs and ask questions. Every answer is cited to the exact page, and if no passage supports an answer it says "not found" instead of guessing.
 
@@ -43,40 +72,25 @@ A study app where students upload their course PDFs and ask questions. Every ans
 
 `React` `FastAPI` `PostgreSQL` `pgvector` `Gemini API` `Supabase Auth` `Docker`
 
-<!-- TODO: link the repo once it's public, e.g. [repo](https://github.com/samirasindha/pagewise) -->
-
 </td>
 <td width="50%" valign="top">
 
-### Shade Triage
-`status: results in, writeup in progress`
+### DreamFlix
+`status: in progress`
 
-Classifies foundation reviews by what went wrong with the shade: depth, undertone, or oxidizing. Compares a careful keyword baseline with a zero-shot DeBERTa model on a hand-labeled test set, with bootstrap confidence intervals.
+A streaming-style site where some shows are only ideas until someone asks AI to generate them. Browsing, search, video playback, watchlists and secure email sign-in already work, and the job system is built so one click can never pay for two videos.
 
-![](https://img.shields.io/badge/hand--labeled-647%20reviews-FFE45C?style=flat-square&labelColor=1F2A44)
-![](https://img.shields.io/badge/relevance%20F1-0.922-FFE45C?style=flat-square&labelColor=1F2A44)
+![](https://img.shields.io/badge/tests-35%20passing-FFE45C?style=flat-square&labelColor=1F2A44)
 
-`Python` `PyTorch` `Transformers` `DeBERTa-v3` `zero-shot NLI`
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Docker`
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### Spoiler Detector
-`status: starting`
-
-Reproducing "Fine-Grained Spoiler Detection from Large-Scale Review Corpora" (ACL 2019) on Goodreads reviews, then testing how well spoiler detection holds up on books the model has never seen. Ends with a Chrome extension that blurs spoilers.
-
-`Python` `PyTorch` `Transformers` `Chrome extension`
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 ### Coming up
-`status: planned`
-
-**DreamFlix** and **TinyVoice Urdu**, a small Urdu speech project.
+**TinyVoice Urdu**, a small Urdu speech project.
 
 </td>
 </tr>
@@ -85,10 +99,10 @@ Reproducing "Fine-Grained Spoiler Detection from Large-Scale Review Corpora" (AC
 ## stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,react,vite,js,html,css,postgres,supabase,docker,git,github,vscode&perline=14" alt="skills"/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,react,nextjs,ts,vite,js,html,css,postgres,supabase,docker,git,github,vscode&perline=14" alt="skills"/>
 </p>
 
-<p align="center"><sub>also: Hugging Face Transformers, pgvector, Gemini API, PyMuPDF, Whisper</sub></p>
+<p align="center"><sub>also: Hugging Face Transformers, ONNX, transformers.js, pgvector, Gemini API, PyMuPDF, Whisper</sub></p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samirasindha&layout=compact&langs_count=6&hide=jupyter%20notebook&bg_color=FFFFFF&title_color=1F2A44&text_color=1F2A44&border_color=C8102E&card_width=380" alt="top languages"/>
