@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/samirasindha">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3200&pause=900&color=1F2A44&background=FFE45C00&center=true&vCenter=true&width=760&lines=CS+student+based+in+Waco%2C+TX;I+build+ML+projects+end+to+end;Spoiler+Detector%3A+blurs+spoilers+right+in+your+browser;Pagewise%3A+ask+your+PDFs%2C+get+the+exact+page;Freeze+the+splits.+Test+once.+Report+honestly." alt="typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3200&pause=900&color=1F2A44&background=FFE45C00&center=true&vCenter=true&width=760&lines=CS+student+based+in+Texas;I+build+ML+projects+end+to+end;Spoiler+Detector%3A+blurs+spoilers+right+in+your+browser;Pagewise%3A+ask+your+PDFs%2C+get+the+exact+page;Freeze+the+splits.+Test+once.+Report+honestly." alt="typing intro"/>
   </a>
 </p>
 
@@ -19,7 +19,7 @@
 ```python
 samira = {
     "studying": "B.S. Computer Science",
-    "based":    "Waco, Texas",
+    "based":    "Texas",
     "builds":   ["ML / NLP projects", "full-stack web apps", "small data pipelines"],
     "stack":    ["Python", "PyTorch", "FastAPI", "React", "Postgres"],
     "also":     "runs social media for a family business",
