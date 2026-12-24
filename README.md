@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/samirasindha">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3200&pause=900&color=1F2A44&background=FFE45C00&center=true&vCenter=true&width=760&lines=CS+student+based+in+Texas;I+build+ML+projects+end+to+end;Spoiler+Detector%3A+blurs+spoilers+right+in+your+browser;Pagewise%3A+ask+your+PDFs%2C+get+the+exact+page;Freeze+the+splits.+Test+once.+Report+honestly." alt="typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=3200&pause=900&color=1F2A44&background=FFE45C00&center=true&vCenter=true&width=760&lines=CS+student+based+in+Texas;I+build+ML+projects+end+to+end;Spoiler+Detector%3A+blurs+spoilers+right+in+your+browser;Pagewise%3A+ask+your+PDFs%2C+get+the+exact+page;DreamFlix%3A+a+streaming+site+AI+agents+can+use;Freeze+the+splits.+Test+once.+Report+honestly." alt="typing intro"/>
   </a>
 </p>
 
@@ -75,14 +75,16 @@ A study app where students upload their course PDFs and ask questions. Every ans
 </td>
 <td width="50%" valign="top">
 
-### DreamFlix
-`status: in progress`
+### [DreamFlix](https://github.com/samirasindha/dreamflix)
+`status: done, AI video generation next`
 
-A streaming-style site where some shows are only ideas until someone asks AI to generate them. Browsing, search, video playback, watchlists and secure email sign-in already work, and the job system is built so one click can never pay for two videos.
+A streaming-style site where some shows are only ideas until someone asks for them. It has my own secure sign-in, search, video playback and watchlists, plus an MCP server so Claude can find titles and manage your list while the page updates live. Load testing found a deadlock that froze the API at 50 users, so I rewrote the backend to be fully async.
 
-![](https://img.shields.io/badge/tests-35%20passing-FFE45C?style=flat-square&labelColor=1F2A44)
+![](https://img.shields.io/badge/tests-51%20passing-FFE45C?style=flat-square&labelColor=1F2A44)
+![](https://img.shields.io/badge/AI%20agents-MCP%20server-FFE45C?style=flat-square&labelColor=1F2A44)
+[![CI](https://github.com/samirasindha/dreamflix/actions/workflows/ci.yml/badge.svg)](https://github.com/samirasindha/dreamflix/actions/workflows/ci.yml)
 
-`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `Docker`
+`Next.js` `TypeScript` `FastAPI` `PostgreSQL` `MCP` `Playwright` `GitHub Actions`
 
 </td>
 </tr>
@@ -99,10 +101,10 @@ A streaming-style site where some shows are only ideas until someone asks AI to 
 ## stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,react,nextjs,ts,vite,js,html,css,postgres,supabase,docker,git,github,vscode&perline=14" alt="skills"/>
+  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,react,nextjs,ts,vite,js,html,css,postgres,supabase,docker,git,github,githubactions,vscode&perline=17" alt="skills"/>
 </p>
 
-<p align="center"><sub>also: Hugging Face Transformers, ONNX, transformers.js, pgvector, Gemini API, PyMuPDF, Whisper</sub></p>
+<p align="center"><sub>also: Hugging Face Transformers, ONNX, transformers.js, pgvector, Gemini API, MCP, Playwright, PyMuPDF, Whisper</sub></p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samirasindha&layout=compact&langs_count=6&hide=jupyter%20notebook&bg_color=FFFFFF&title_color=1F2A44&text_color=1F2A44&border_color=C8102E&card_width=380" alt="top languages"/>
