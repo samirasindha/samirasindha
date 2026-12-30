@@ -114,10 +114,6 @@ A small Urdu voice that runs in the browser and works out which word you mean. U
 
 <p align="center"><sub>also: Hugging Face Transformers, ONNX, transformers.js, pgvector, Gemini API, MCP, Playwright, PyMuPDF, Whisper</sub></p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samirasindha&layout=compact&langs_count=6&hide=jupyter%20notebook&bg_color=F4EDE1&title_color=5A0F1E&text_color=3D0A13&border_color=B3122F&card_width=380" alt="top languages"/>
-</p>
-
 ---
 
 <p align="center">
