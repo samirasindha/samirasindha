@@ -65,7 +65,7 @@ Three classifiers for foundation shade complaints (depth, undertone, oxidizing),
 <tr>
 <td width="50%" valign="top">
 
-### Pagewise
+### [Pagewise](https://github.com/samirasindha/pagewise)
 `status: built and evaluated, sign-in next`
 
 A study app where students upload their course PDFs and ask questions. Every answer is cited to the exact page, and if no passage supports an answer it says "not found" instead of guessing. On a 34-question hand-labeled test, it cited the right page for all 24 answerable questions and refused all 10 unanswerable ones, including 6 on-topic trick questions.
