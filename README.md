@@ -50,7 +50,7 @@ Reproduced an ACL 2019 spoiler-detection paper on 60,000 Goodreads reviews, then
 </td>
 <td width="50%" valign="top">
 
-### Shade Triage
+### [Shade Triage](https://github.com/samirasindha/shade-triage)
 `status: done`
 
 Three classifiers for foundation shade complaints (depth, undertone, oxidizing), scored on hand-labeled reviews with bootstrap confidence intervals. A fine-tuned DeBERTa model beat a careful keyword baseline and a zero-shot model on depth and undertone.
