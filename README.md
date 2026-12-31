@@ -119,9 +119,6 @@ A personal library app that checks every book on my want-to-read list against Li
 
 <p align="center"><sub>also: Hugging Face Transformers, ONNX, transformers.js, pgvector, Gemini API, PyMuPDF, Whisper</sub></p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samirasindha&layout=compact&langs_count=6&hide=jupyter%20notebook&bg_color=FFFFFF&title_color=1F2A44&text_color=1F2A44&border_color=C8102E&card_width=380" alt="top languages"/>
-</p>
 
 ---
 
