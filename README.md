@@ -23,7 +23,6 @@ samira = {
     "based":    "Texas",
     "builds":   ["ML / NLP projects", "full-stack web apps", "browser extensions"],
     "stack":    ["Python", "PyTorch", "FastAPI", "React", "Postgres"],
-    "also":     "runs social media for a family business",
     "rule":     "tune on dev, test once, write down every decision",
 }
 ```
